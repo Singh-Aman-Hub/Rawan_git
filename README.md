@@ -46,5 +46,5 @@ La simulazione consiste in un drone controllato da nodi ROS 2 che, a seguto del 
 La simulazione è gestita da un nodo ROS 2 con funzione di orchestratore (file C++ /my_sim_tesi_ros2_nodes/src/orchestrator_node.cpp). Esso, all'inizio della simulazione, pubblica sul topic /quadcopter/start_navigation la stringa "start_drone_navigation" che viene letta dall'action client (file /my_sim_tesi_ros2_nodes/src/pose_control_action_client.cpp) che comincia ad inviare i goal al server (file /my_sim_tesi_ros2_nodes/src/pose_control_action_server.cpp) che iniva comandi di velocità al drone. Al termine dei goal, il client pubblica sul topic /quadcopter/end_navigation la stringa "end_drone_navigation" che viene ricevuta dall'ochestratore che pubblica sul topic /goal_pose di nav2 le coordinate che il robot a guida autonoma dovrà raggiungere così che esso possa avviare la navigazione.  
 Il seguente sequence diagram descrive, con un livello di astrazione tale da non mostrare i dettagli implementativi del sistema nav2, l'ordine degli eventi durante la simulazione
 ![Testo alternativo](img/sequence_diagram.png)
-### Riferimenti bibliografici
-Tutto il materiale di terze parti che è stato utilizzato, è stato citato nella bibliografia presente al termine del pdf della tesi.
+
+Hi this is a new chnage that may give you some conflicts let's see.
